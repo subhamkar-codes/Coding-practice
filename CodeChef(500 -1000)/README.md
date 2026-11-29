@@ -102,6 +102,8 @@ This follows my earlier folder, which covered the 500-rated warm-up set. Here th
 | 88 | Recent contest problems | RecentContestProblems.java | 793 | count one code, subtract from n for the other |
 | 89 | Primality Test | PrimalityTest.java | 850 | trial division up to the square root |
 | 90 | The Lead Game | TheLeadGame.java | 1190 | track the running totals and the largest lead |
+| 91 | The Cooler Dilemma 2 | TheCoolerDilemma2.java | 798 | largest whole number of months that costs strictly less than the purchase price |
+
 
 New rows are added in batches, only for problems that are marked solved on CodeChef.
 
