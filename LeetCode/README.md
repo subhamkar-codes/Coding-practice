@@ -29,7 +29,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 104 | Maximum Depth of Binary Tree | `solutions/src/P0104_MaximumDepth.java` | Easy | Recursive DFS: an empty node has depth 0, otherwise the depth is 1 plus the larger of the two subtree depths. O(n) time, O(h) space for the recursion stack. |
 | 110 | Balanced Binary Tree | `solutions/src/P0110_BalancedBinaryTree.java` | Easy | Recursive DFS that returns each subtree's height, or -1 if any subtree is unbalanced. At each node, check that the heights differ by at most 1. One pass: O(n) time, O(h) space for the recursion stack. |
 | 111 | Minimum Depth of Binary Tree | `solutions/src/P0111_MinimumDepthOfBinaryTree.java` | Easy | Recursive DFS: an empty node has depth 0. If one child is missing, follow only the other child, because a missing child is not a leaf. Otherwise take 1 plus the smaller depth. O(n) time, O(h) space for the recursion stack. |
-| 112 | Path Sum |[P0112_PathSum.java](P0112_PathSum.java) | Easy |  Recursion (DFS): subtract each node's value from the target and check at the leaf |
+| 112 | Path Sum |`solutions/src/P0112_PathSum.java` | Easy |  Recursion (DFS): subtract each node's value from the target and check at the leaf |
 
 
 ## File Structure
