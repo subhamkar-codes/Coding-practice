@@ -82,6 +82,28 @@ This follows my earlier folder, which covered the 500-rated warm-up set. Here th
 | 68 | Pass or Fail | PassOrFail.java | 730 | score is 3 per correct minus 1 per wrong, compare to the pass mark |
 | 69 | Cyclic Quadrilateral | CyclicQuadrilateral.java | 735 | opposite angles must sum to 180 |
 | 70 | Too many items | TooManyItems.java | 738 | ceiling division with integers |
+| 71 | Chef Fantasy 11 | ChefFantasy11.java | 739 | ordered pairs from n players: n * (n - 1) |
+| 72 | Building Race | BuildingRace.java | 739 | compare arrival times of two climbers |
+| 73 | Chef and Races | ChefAndRaces.java | 745 | count Chef's races that don't clash with the rival's |
+| 74 | Endless Appetizers | EndlessAppetizers.java | 752 | extra sticks from the payout, then ceiling division by plate size |
+| 75 | Presents for Cheffina | PresentsForCheffina.java | 757 | every group of 5 gifts costs 4 coins |
+| 76 | Small Factorial | SmallFactorial.java | 700 | factorial with a loop |
+| 77 | Possible Victory | PossibleVictory.java | 769 | best case: all remaining balls score 6 |
+| 78 | Chef And Operators | ChefAndOperators.java | 520 | three-way comparison with if / else if / else |
+| 79 | Dracula Eats | DraculaEats.java | 763 | count Tuesdays in n days with integer division |
+| 80 | Mutated Minions | MutatedMinions.java | 970 | count values divisible by 7 after adding K |
+| 81 | Reach fast | ReachFast.java | 777 | ceiling division of the distance by the step size |
+| 82 | Single-use Attack | SingleUseAttack.java | 777 | one special attack, then ceiling division of the rest |
+| 83 | Get Lowest Free | GetLowestFree.java | 778 | total minus the smallest price |
+| 84 | Minimum number of Flips | MinimumNumberOfFlips.java | 781 | odd length is impossible, otherwise half the absolute sum |
+| 85 | Binary Battles | BinaryBattles.java | 786 | count rounds by halving, breaks are one fewer |
+| 86 | Best of Two | BestOfTwo.java | 789 | score is the sum of the two highest rolls |
+| 87 | Degree of Polynomial | DegreeOfPolynomial.java | 793 | last index with a nonzero coefficient |
+| 88 | Recent contest problems | RecentContestProblems.java | 793 | count one code, subtract from n for the other |
+| 89 | Primality Test | PrimalityTest.java | 850 | trial division up to the square root |
+| 90 | The Lead Game | TheLeadGame.java | 1190 | track the running totals and the largest lead |
+| 91 | The Cooler Dilemma 2 | TheCoolerDilemma2.java | 798 | largest whole number of months that costs strictly less than the purchase price |
+
 
 New rows are added in batches, only for problems that are marked solved on CodeChef.
 
