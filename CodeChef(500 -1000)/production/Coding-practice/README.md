@@ -1,0 +1,67 @@
+# CodeChef: 1000 to 1200 Difficulty Rating (Java)
+
+Solutions to the CodeChef practice course for the **1000 to 1200 difficulty rating** range, written in Java.
+
+This follows my 500 to 1000 folder, which is finished. Here the problems need more than one idea at a time: loops over strings and arrays, counters that reset, and early exits.
+
+**Status:** In progress
+
+**Solved:** 1 problem
+
+---
+
+## Problems
+
+| # | Problem | File | Rating | Concept |
+|---|---------|------|--------|---------|
+| 1 | Easy Pronunciation | EasyPronunciation.java | 1000 | Counting a run of consecutive consonants, resetting the counter on a vowel, early exit with `break` |
+
+New rows are added in batches, only for problems marked solved on CodeChef.
+
+---
+
+## Concepts practised
+
+- Walking through a string with `charAt`
+- Counting a run and resetting it when the pattern breaks
+
+This list grows only when a new idea comes up, not with every problem.
+
+---
+
+## How I work on each problem
+
+1. Read the constraints first, since they hint at the expected approach.
+2. Solve it, then trace the sample inputs by hand.
+3. Clean it up: names that match the problem, no redundant conditions, no magic numbers, consistent formatting.
+4. Check for hidden risks (boundary values, `int` overflow, output casing).
+5. Add the row to the table once the problem is marked solved.
+
+---
+
+## Code style
+
+- Class and file names in `PascalCase` that match the problem name
+- Variable names that say what they hold
+- Output format is kept consistent within a file (`Yes` / `No`)
+- Formatted with IntelliJ's reformat command before committing
+
+---
+
+## Running a solution
+
+Each file has its own `main` method and reads from standard input.
+
+```bash
+javac src/EasyPronunciation.java
+java -cp src EasyPronunciation
+```
+
+In IntelliJ, use the green run arrow next to `main`.
+
+---
+
+## Notes
+
+- Problems are CodeChef's, linked by title on the platform. This repo only holds my own solutions.
+- Related folders in this repo: CodeChef (500 to 1000), LeetCode, HackerRank.
