@@ -15,6 +15,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | # | Problem | File | Rating | Concept |
 |---|---------|------|--------|---------|
 | 1 | Easy Pronunciation | EasyPronunciation.java | 1000 | Counting a run of consecutive consonants, resetting the counter on a vowel, early exit with `break` |
+| 2 | ATM Machine | ATMMachine.java | 1001 | Running balance: subtract each withdrawal while enough remains; a failed withdrawal leaves the balance unchanged |
+
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
