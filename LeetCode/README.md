@@ -30,7 +30,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 110 | Balanced Binary Tree | `solutions/src/P0110_BalancedBinaryTree.java` | Easy | Recursive DFS that returns each subtree's height, or -1 if any subtree is unbalanced. At each node, check that the heights differ by at most 1. One pass: O(n) time, O(h) space for the recursion stack. |
 | 111 | Minimum Depth of Binary Tree | `solutions/src/P0111_MinimumDepthOfBinaryTree.java` | Easy | Recursive DFS: an empty node has depth 0. If one child is missing, follow only the other child, because a missing child is not a leaf. Otherwise take 1 plus the smaller depth. O(n) time, O(h) space for the recursion stack. |
 | 112 | Path Sum |`solutions/src/P0112_PathSum.java` | Easy |  Recursion (DFS): subtract each node's value from the target and check at the leaf |
-
+| 118 | Pascal's Triangle | `solutions/src/P0118_PascalsTriangle.java` | Easy | Build each row from the previous row: the ends are 1, each middle value is the sum of the two above it |
 
 ## File Structure
 
