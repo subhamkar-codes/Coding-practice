@@ -32,7 +32,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 112 | Path Sum |`solutions/src/P0112_PathSum.java` | Easy |  Recursion (DFS): subtract each node's value from the target and check at the leaf |
 | 118 | Pascal's Triangle | `solutions/src/P0118_PascalsTriangle.java` | Easy | Build each row from the previous row: the ends are 1, each middle value is the sum of the two above it |
 | 119 | Pascal's Triangle II | `solutions/src/P0119_PascalsTriangleII.java` | Easy | Build the row in place, updating from right to left so each value still reads the old one |
-
+| 121 | Best Time to Buy and Sell Stock | `solutions/src/P0121_BestTimeToBuyAndSellStock.java` | Easy | Two pointers: move the buy pointer to any lower price, otherwise update the best profit |
 
 ## File Structure
 
