@@ -33,6 +33,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 118 | Pascal's Triangle | `solutions/src/P0118_PascalsTriangle.java` | Easy | Build each row from the previous row: the ends are 1, each middle value is the sum of the two above it |
 | 119 | Pascal's Triangle II | `solutions/src/P0119_PascalsTriangleII.java` | Easy | Build the row in place, updating from right to left so each value still reads the old one |
 | 121 | Best Time to Buy and Sell Stock | `solutions/src/P0121_BestTimeToBuyAndSellStock.java` | Easy | Two pointers: move the buy pointer to any lower price, otherwise update the best profit |
+| 125 | Valid Palindrome | `solutions/src/P0125_ValidPalindrome.java` | Easy | Filter `s` into a `StringBuilder` keeping only lowercase letters and digits, then compare with two pointers from both ends. O(n) time, O(n) space. |
+
 
 ## File Structure
 
