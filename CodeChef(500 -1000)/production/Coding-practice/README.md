@@ -16,7 +16,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 |---|---------|------|--------|---------|
 | 1 | Easy Pronunciation | EasyPronunciation.java | 1000 | Counting a run of consecutive consonants, resetting the counter on a vowel, early exit with `break` |
 | 2 | ATM Machine | ATMMachine.java | 1001 | Running balance: subtract each withdrawal while enough remains; a failed withdrawal leaves the balance unchanged |
-
+| 3 | TCS Examination | TCSExamination.java | 1006 | Tie-breaking in order: compare totals, then DSA, then TOC, otherwise a tie |
+| 4 | Adjacent Sum Parity | AdjacentSumParity.java | 1013 | The cyclic parity sums always XOR to 0, so a valid array exists only if the number of 1s is even |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
