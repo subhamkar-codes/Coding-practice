@@ -2,6 +2,10 @@ import java.util.Scanner;
 
 public class BreakTheStick {
      public static void main(String[] args) {
+         extracted();
+     }
+
+    private static void extracted() {
         Scanner sc = new Scanner(System.in);
         int t = sc.nextInt();
         for (int i = 0; i < t; i++) {
