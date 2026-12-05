@@ -20,7 +20,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 4 | Adjacent Sum Parity | AdjacentSumParity.java | 1013 | The cyclic parity sums always XOR to 0, so a valid array exists only if the number of 1s is even |
 | 5 | Candies | 1018 | Frequency counting (no value may appear 3+ times) | [Candies.java](Candies.java) |
 | 6 | Chef Diet | 1025 | Running total / simulation | [ChefDiet.java](ChefDiet.java) |
-
+| 7 | Break the Stick | 1026 | Parity observation (math, no simulation) | [BreakTheStick.java](BreakTheStick.java) |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
