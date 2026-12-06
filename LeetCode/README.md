@@ -35,6 +35,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 121 | Best Time to Buy and Sell Stock | `solutions/src/P0121_BestTimeToBuyAndSellStock.java` | Easy | Two pointers: move the buy pointer to any lower price, otherwise update the best profit |
 | 125 | Valid Palindrome | `solutions/src/P0125_ValidPalindrome.java` | Easy | Filter `s` into a `StringBuilder` keeping only lowercase letters and digits, then compare with two pointers from both ends. O(n) time, O(n) space. |
 | 136 | Single Number | `solutions/src/P0136_SingleNumber.java` | Easy | XOR every element into `result`: equal pairs cancel to 0, leaving the single value. O(n) time, O(1) space. |
+| 141 | Linked List Cycle | `solutions/src/P0141_LinkedListCycle.java` | Easy | Floyd's cycle detection: `slow` moves 1 step and `fast` moves 2. If they ever meet there is a cycle; if `fast` reaches null there is none. O(n) time, O(1) space. |
+
 
 ## File Structure
 
