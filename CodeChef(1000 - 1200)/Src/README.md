@@ -21,7 +21,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 5 | Candies | 1018 | Frequency counting (no value may appear 3+ times) | [Candies.java](Candies.java) |
 | 6 | Chef Diet | 1025 | Running total / simulation | [ChefDiet.java](ChefDiet.java) |
 | 7 | Break the Stick | 1026 | Parity observation (math, no simulation) | [BreakTheStick.java](BreakTheStick.java) |
-
+| 8 | Encoding Message | 1027 | String manipulation (pair swap + alphabet mirror) | [EncodingMessage.java](EncodingMessage.java) |
 New rows are added in batches, only for problems marked solved on CodeChef.
 
 ---
