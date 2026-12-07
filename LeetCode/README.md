@@ -36,7 +36,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 125 | Valid Palindrome | `solutions/src/P0125_ValidPalindrome.java` | Easy | Filter `s` into a `StringBuilder` keeping only lowercase letters and digits, then compare with two pointers from both ends. O(n) time, O(n) space. |
 | 136 | Single Number | `solutions/src/P0136_SingleNumber.java` | Easy | XOR every element into `result`: equal pairs cancel to 0, leaving the single value. O(n) time, O(1) space. |
 | 141 | Linked List Cycle | `solutions/src/P0141_LinkedListCycle.java` | Easy | Floyd's cycle detection: `slow` moves 1 step and `fast` moves 2. If they ever meet there is a cycle; if `fast` reaches null there is none. O(n) time, O(1) space. |
-
+| 144 | Binary Tree Preorder Traversal | `solutions/src/P0144_BinaryTreePreorderTraversal.java` | Easy | Recursive DFS: add the node's value first, then recurse left, then right, collecting into a shared list. O(n) time, O(h) space for the recursion stack. |
 
 ## File Structure
 
