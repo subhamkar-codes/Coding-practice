@@ -25,7 +25,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 9 | Bear and Candies 123 | 1028 | Simulation (alternating turns, cumulative limits) | [BearAndCandies123.java](BearAndCandies123.java) |
 | 10 | Elections in Chefland 2 | 1034 | Conditionals (majority check with if/else-if) | [ElectionsInChefland2.java](ElectionsInChefland2.java) |
 | 11 | Chef and Two Strings | 1036 | String comparison (min/max difference with wildcard '?') | [ChefandTwoStrings.java](ChefandTwoStrings.java) |
-
+| 12 | Card Removal | 1039 | Frequency counting (answer = n - highest frequency) | [CardRemoval.java](CardRemoval.java) |
 
 
 New rows are added in batches, only for problems marked solved on CodeChef.
