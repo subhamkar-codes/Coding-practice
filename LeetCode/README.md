@@ -38,6 +38,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 141 | Linked List Cycle | `solutions/src/P0141_LinkedListCycle.java` | Easy | Floyd's cycle detection: `slow` moves 1 step and `fast` moves 2. If they ever meet there is a cycle; if `fast` reaches null there is none. O(n) time, O(1) space. |
 | 144 | Binary Tree Preorder Traversal | `solutions/src/P0144_BinaryTreePreorderTraversal.java` | Easy | Recursive DFS: add the node's value first, then recurse left, then right, collecting into a shared list. O(n) time, O(h) space for the recursion stack. |
 | 145 | Binary Tree Postorder Traversal | `solutions/src/P0145_BinaryTreePostorderTraversal.java` | Easy | Recursive DFS: recurse left, then right, then add the node's value, collecting into a shared list. O(n) time, O(h) space for the recursion stack. |
+| 160 | Intersection of Two Linked Lists | `solutions/src/P0160_IntersectionOfTwoLinkedLists.java` | Easy | Two pointers: each walks its own list, then switches to the other list's head. Both travel the same total length, so they meet at the intersection, or both hit null if there is none. O(m + n) time, O(1) space. |
+
 
 ## File Structure
 
