@@ -6,7 +6,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 
 **Status:** In progress
 
-**Solved:** 1 problem
+**Solved:** 12 problems
 
 ---
 
@@ -18,15 +18,14 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 2 | ATM Machine | ATMMachine.java | 1001 | Running balance: subtract each withdrawal while enough remains; a failed withdrawal leaves the balance unchanged |
 | 3 | TCS Examination | TCSExamination.java | 1006 | Tie-breaking in order: compare totals, then DSA, then TOC, otherwise a tie |
 | 4 | Adjacent Sum Parity | AdjacentSumParity.java | 1013 | The cyclic parity sums always XOR to 0, so a valid array exists only if the number of 1s is even |
-| 5 | Candies | 1018 | Frequency counting (no value may appear 3+ times) | [Candies.java](Candies.java) |
-| 6 | Chef Diet | 1025 | Running total / simulation | [ChefDiet.java](ChefDiet.java) |
-| 7 | Break the Stick | 1026 | Parity observation (math, no simulation) | [BreakTheStick.java](BreakTheStick.java) |
-| 8 | Encoding Message | 1027 | String manipulation (pair swap + alphabet mirror) | [EncodingMessage.java](EncodingMessage.java) |
-| 9 | Bear and Candies 123 | 1028 | Simulation (alternating turns, cumulative limits) | [BearAndCandies123.java](BearAndCandies123.java) |
-| 10 | Elections in Chefland 2 | 1034 | Conditionals (majority check with if/else-if) | [ElectionsInChefland2.java](ElectionsInChefland2.java) |
-| 11 | Chef and Two Strings | 1036 | String comparison (min/max difference with wildcard '?') | [ChefandTwoStrings.java](ChefandTwoStrings.java) |
-| 12 | Card Removal | 1039 | Frequency counting (answer = n - highest frequency) | [CardRemoval.java](CardRemoval.java) |
-
+| 5 | Candies | Candies.java | 1018 | Frequency counting: no value may appear 3 or more times |
+| 6 | Chef Diet | ChefDiet.java | 1025 | Running total simulation; record the first day the stored protein falls short |
+| 7 | Break the Stick | BreakTheStick.java | 1026 | Parity observation: an odd length can never produce an even piece |
+| 8 | Encoding Message | EncodingMessage.java | 1027 | Pair swapping plus an alphabet mirror with `char` arithmetic |
+| 9 | Bear and Candies 123 | BearAndCandies123.java | 1028 | Simulation of alternating turns against cumulative limits |
+| 10 | Elections in Chefland 2 | ElectionsInChefland2.java | 1034 | Majority check with an if/else-if chain |
+| 11 | Chef and Two Strings | ChefandTwoStrings.java | 1036 | Min and max difference with a wildcard `?` |
+| 12 | Card Removal | CardRemoval.java | 1039 | Frequency counting: answer is `n` minus the highest frequency |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
@@ -36,6 +35,12 @@ New rows are added in batches, only for problems marked solved on CodeChef.
 
 - Walking through a string with `charAt`
 - Counting a run and resetting it when the pattern breaks
+- Frequency counting with an array indexed by value
+- Simulating alternating turns and running totals
+- Reasoning about parity instead of simulating
+- `char` arithmetic for shifts and alphabet mirroring
+- Minimum and maximum bounds when some inputs are unknown (wildcards)
+- Conditional chains for majorities and tie-breaking
 
 This list grows only when a new idea comes up, not with every problem.
 
