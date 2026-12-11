@@ -40,6 +40,9 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 145 | Binary Tree Postorder Traversal | `solutions/src/P0145_BinaryTreePostorderTraversal.java` | Easy | Recursive DFS: recurse left, then right, then add the node's value, collecting into a shared list. O(n) time, O(h) space for the recursion stack. |
 | 160 | Intersection of Two Linked Lists | `solutions/src/P0160_IntersectionOfTwoLinkedLists.java` | Easy | Two pointers: each walks its own list, then switches to the other list's head. Both travel the same total length, so they meet at the intersection, or both hit null if there is none. O(m + n) time, O(1) space. |
 | 168 | Excel Sheet Column Title | `solutions/src/P0168_ExcelSheetColumnTitle.java` | Easy | Bijective base-26: subtract 1 each step so A-Z map to 0-25, take `% 26` for the letter, divide by 26, then reverse the builder. O(log n) time, O(log n) space for the result. |
+| 169 | Majority Element | `solutions/src/P0169_MajorityElement.java` | Easy | Boyer-Moore voting: keep a candidate and a count, +1 for a match and -1 for a mismatch, and pick a new candidate when the count hits 0. The majority element survives the cancelling. O(n) time, O(1) space. |
+
+
 
 ## File Structure
 
