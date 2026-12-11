@@ -26,6 +26,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 10 | Elections in Chefland 2 | ElectionsInChefland2.java | 1034 | Majority check with an if/else-if chain |
 | 11 | Chef and Two Strings | ChefandTwoStrings.java | 1036 | Min and max difference with a wildcard `?` |
 | 12 | Card Removal | CardRemoval.java | 1039 | Frequency counting: answer is `n` minus the highest frequency |
+| 13 | Even-tual Reduction | EventualReduction.java | 1040 | Parity of letter counts: the whole string can be erased only if every letter appears an even number of times |
+
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
