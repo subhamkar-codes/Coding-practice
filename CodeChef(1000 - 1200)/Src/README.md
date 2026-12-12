@@ -27,6 +27,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 11 | Chef and Two Strings | ChefandTwoStrings.java | 1036 | Min and max difference with a wildcard `?` |
 | 12 | Card Removal | CardRemoval.java | 1039 | Frequency counting: answer is `n` minus the highest frequency |
 | 13 | Even-tual Reduction | EventualReduction.java | 1040 | Parity of letter counts: the whole string can be erased only if every letter appears an even number of times |
+| 14 | Zero String | ZeroString.java | 1042 | Comparing two strategies and taking the smaller count: delete every 1, or flip once and delete the original 0s |
 
 
 New rows are added in batches, only for problems marked solved on CodeChef.
@@ -43,6 +44,7 @@ New rows are added in batches, only for problems marked solved on CodeChef.
 - `char` arithmetic for shifts and alphabet mirroring
 - Minimum and maximum bounds when some inputs are unknown (wildcards)
 - Conditional chains for majorities and tie-breaking
+- Comparing a few candidate strategies and keeping the minimum
 
 This list grows only when a new idea comes up, not with every problem.
 
