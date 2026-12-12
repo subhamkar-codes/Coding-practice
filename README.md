@@ -1,37 +1,33 @@
 # Coding Practice
 
-This repository contains my solutions to programming problems that I solve while learning and improving my problem-solving skills.
+My solutions to programming problems, written while learning and improving my problem-solving skills.
 
-The main languages currently covered are **C** and **Java**.
+Languages: **Java**, **C** and **SQL** (MySQL).
 
 ## 📚 Platforms
 
-- HackerRank
-- CodeChef
-- LeetCode
+- LeetCode (Java and SQL)
+- CodeChef (Java)
+- HackerRank (Java and C)
 
 ## 🗂️ Repository Structure
 
 ```text
-coding-practice/
+Coding-practice/
+├── LeetCode/                  Java solutions
+├── SQL/
+│   └── LeetCode/              MySQL solutions
+├── CodeChef(500 -1000)/       Java
+├── CodeChef(1000 - 1200)/
+│   └── Src/                   Java
+├── CodeChef/
+├── CC Beginner DSA/
+│   └── String/
+├── java/
+│   └── HackerRank/
 ├── C/
 │   └── HackerRank/
-│   
-│
-├── Java/
-│   └── HackerRank/
-│ 
-│ 
-├── CodeChef/
-│   
-│ 
-│ 
-├── CodeChef(500-1000)/
-│   
-│
-│
-├── LeetCode/
-│   
-│
-│
 └── README.md
+```
+
+Each platform folder has its own README with a table of solved problems and the approach used for each.
