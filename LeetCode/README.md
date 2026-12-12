@@ -41,7 +41,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 160 | Intersection of Two Linked Lists | `solutions/src/P0160_IntersectionOfTwoLinkedLists.java` | Easy | Two pointers: each walks its own list, then switches to the other list's head. Both travel the same total length, so they meet at the intersection, or both hit null if there is none. O(m + n) time, O(1) space. |
 | 168 | Excel Sheet Column Title | `solutions/src/P0168_ExcelSheetColumnTitle.java` | Easy | Bijective base-26: subtract 1 each step so A-Z map to 0-25, take `% 26` for the letter, divide by 26, then reverse the builder. O(log n) time, O(log n) space for the result. |
 | 169 | Majority Element | `solutions/src/P0169_MajorityElement.java` | Easy | Boyer-Moore voting: keep a candidate and a count, +1 for a match and -1 for a mismatch, and pick a new candidate when the count hits 0. The majority element survives the cancelling. O(n) time, O(1) space. |
-
+| 171 | Excel Sheet Column Number | `solutions/src/P0171_ExcelSheetColumnNumber.java` | Easy | Base-26 accumulation: scan left to right, map each letter to 1-26 with `charAt(i) - 'A' + 1`, and update `result = result * 26 + letterValue`. O(n) time, O(1) space. |
 
 
 ## File Structure
@@ -72,7 +72,7 @@ Files can include a `main` method with `Scanner` input for local testing and a p
 - Computing tree height with recursion (1 + max of the two subtrees)
 - Using a sentinel return value to carry both a height and a failure signal in one recursive pass
 - Handling the one-child case so a null subtree isn't mistaken for a leaf
-
+- Converting letters to numbers with `char` arithmetic and base-26 accumulation
 
 ## Tech
 
