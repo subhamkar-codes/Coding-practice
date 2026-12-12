@@ -1,0 +1,87 @@
+# LeetCode: SQL Practice (MySQL)
+
+Solutions to LeetCode database problems, written in **MySQL** while learning SQL alongside my Java and Spring Boot work.
+
+I started SQL practice here because my projects use MySQL, and I want to write queries confidently instead of only relying on the ORM.
+
+**Status:** In progress
+
+**Solved:** 1 problem
+
+---
+
+## Problems
+
+| # | Problem | File | Difficulty | Approach |
+|---|---------|------|------------|----------|
+| 175 | Combine Two Tables | `P0175_CombineTwoTables.sql` | Easy | `LEFT JOIN` from `Person` to `Address` on `personId`, so every person is kept. When there is no matching address, `city` and `state` come back as `NULL`. |
+
+New rows are added only for problems marked solved on LeetCode.
+
+---
+
+## Example
+
+**175. Combine Two Tables**
+
+```sql
+SELECT p.firstName,
+       p.lastName,
+       a.city,
+       a.state
+FROM Person p
+LEFT JOIN Address a
+    ON a.personId = p.personId;
+```
+
+---
+
+## Concepts practised
+
+- Selecting specific columns instead of `SELECT *`
+- `LEFT JOIN` to keep every row from the left table
+- Joining two tables on a shared key (`personId`)
+- How `NULL` appears when a join finds no match
+- Table aliases for shorter, clearer queries
+
+This list grows only when a new idea comes up, not with every problem.
+
+---
+
+## How I work on each problem
+
+1. Read the table schemas and the sample output first.
+2. Create the tables and a few rows in MySQL Workbench, including edge cases such as a person with no address.
+3. Write the query and compare the result with the expected output by hand.
+4. Clean it up: uppercase keywords, one clause per line, aliases, no unused columns.
+5. Submit on LeetCode, then add the row to the table once the problem is marked solved.
+
+---
+
+## Query style
+
+- Keywords in uppercase (`SELECT`, `FROM`, `LEFT JOIN`, `ON`)
+- One clause per line
+- Short aliases for tables once a query has a join
+- Column names listed explicitly instead of `SELECT *`
+- Only the final query is saved in the file; scratch queries used for checking data are left out
+
+---
+
+## Running a query
+
+Each file holds one solution query.
+
+1. Open MySQL Workbench and connect to a local MySQL server.
+2. Create the tables from the problem's SQL schema, and insert the sample data.
+3. Paste the query from the `.sql` file and run it.
+
+On LeetCode, paste the same query into the MySQL editor and submit.
+
+---
+
+## Notes
+
+- Problems belong to LeetCode, linked by title on the platform. This folder holds only my own solutions.
+- Related folders in this repo: `solutions/src` (Java solutions).
+- Related project: `sql-basics`, where I keep my own SQL learning notes.
