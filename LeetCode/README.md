@@ -44,7 +44,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 171 | Excel Sheet Column Number | `solutions/src/P0171_ExcelSheetColumnNumber.java` | Easy | Base-26 accumulation: scan left to right, map each letter to 1-26 with `charAt(i) - 'A' + 1`, and update `result = result * 26 + letterValue`. O(n) time, O(1) space. |
 | 4139 | Longest Subsequence With Prime Differences I | `solutions/src/P4139_LongestSubsequenceWithPrimeDifferencesI.java` | Easy | DP over pairs, with a trial-division primality check on the index gap. Worked out with AI assistance; I'm re-solving it independently. |
 | 4141 | Longest Subsequence With Prime Differences II | `solutions/src/P4141_LongestSubsequenceWithPrimeDifferencesII.java` | Medium | Sieve of Eratosthenes up to `max - min` to mark primes, then DP over pairs: `dp[i]` is the longest good subsequence ending at `i`, updated from every earlier `j` where `abs(nums[i] - nums[j])` is prime. Algorithm worked out with AI assistance; I'm re-solving it independently. O(n² + M log log M) time and O(n + M) space, where M = `max - min`. |
-
+| 190 | Reverse Bits | `solutions/src/P0190_ReverseBits.java` | Easy | Extract the 32 bits of `n` into an array with `n & 1` and `n >>> 1`, then rebuild the number with the bits in reverse order. O(1) time and O(1) space, since the array is always 32 long. |
 
 ## File Structure
 
