@@ -28,7 +28,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 12 | Card Removal | CardRemoval.java | 1039 | Frequency counting: answer is `n` minus the highest frequency |
 | 13 | Even-tual Reduction | EventualReduction.java | 1040 | Parity of letter counts: the whole string can be erased only if every letter appears an even number of times |
 | 14 | Zero String | ZeroString.java | 1042 | Comparing two strategies and taking the smaller count: delete every 1, or flip once and delete the original 0s |
-
+| 15 | Airline Restrictions | AirlineRestrictions.java | 1042 | Try each bag as the carried one: the other two checked in must sum to at most `D`, and the carried bag must weigh at most `E` |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
