@@ -42,6 +42,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 168 | Excel Sheet Column Title | `solutions/src/P0168_ExcelSheetColumnTitle.java` | Easy | Bijective base-26: subtract 1 each step so A-Z map to 0-25, take `% 26` for the letter, divide by 26, then reverse the builder. O(log n) time, O(log n) space for the result. |
 | 169 | Majority Element | `solutions/src/P0169_MajorityElement.java` | Easy | Boyer-Moore voting: keep a candidate and a count, +1 for a match and -1 for a mismatch, and pick a new candidate when the count hits 0. The majority element survives the cancelling. O(n) time, O(1) space. |
 | 171 | Excel Sheet Column Number | `solutions/src/P0171_ExcelSheetColumnNumber.java` | Easy | Base-26 accumulation: scan left to right, map each letter to 1-26 with `charAt(i) - 'A' + 1`, and update `result = result * 26 + letterValue`. O(n) time, O(1) space. |
+| 4139 | Longest Subsequence With Prime Differences I | `solutions/src/P4139_LongestSubsequenceWithPrimeDifferencesI.java` | Easy | DP over pairs, with a trial-division primality check on the index gap. Worked out with AI assistance; I'm re-solving it independently. |
+| 4141 | Longest Subsequence With Prime Differences II | `solutions/src/P4141_LongestSubsequenceWithPrimeDifferencesII.java` | Medium | Sieve of Eratosthenes up to `max - min` to mark primes, then DP over pairs: `dp[i]` is the longest good subsequence ending at `i`, updated from every earlier `j` where `abs(nums[i] - nums[j])` is prime. Algorithm worked out with AI assistance; I'm re-solving it independently. O(n² + M log log M) time and O(n + M) space, where M = `max - min`. |
 
 
 ## File Structure
