@@ -75,6 +75,8 @@ Files can include a `main` method with `Scanner` input for local testing and a p
 - Using a sentinel return value to carry both a height and a failure signal in one recursive pass
 - Handling the one-child case so a null subtree isn't mistaken for a leaf
 - Converting letters to numbers with `char` arithmetic and base-26 accumulation
+- Bit manipulation: extracting bits with `& 1` and unsigned shifts with `>>>`
+
 
 ## Tech
 
