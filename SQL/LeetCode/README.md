@@ -15,6 +15,8 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | # | Problem | File | Difficulty | Approach |
 |---|---------|------|------------|----------|
 | 175 | Combine Two Tables | `P0175_CombineTwoTables.sql` | Easy | `LEFT JOIN` from `Person` to `Address` on `personId`, so every person is kept. When there is no matching address, `city` and `state` come back as `NULL`. |
+| 181 | Employees Earning More Than Their Managers | `P0181_EmployeesEarningMoreThanTheirManagers.sql` | Easy | Self-join `Employee` as `e` (employee) and `m` (manager) on `e.managerId = m.id`, then keep rows where `e.salary > m.salary`. Employees with no manager drop out of the inner join. |
+
 
 New rows are added only for problems marked solved on LeetCode.
 
@@ -43,7 +45,7 @@ LEFT JOIN Address a
 - Joining two tables on a shared key (`personId`)
 - How `NULL` appears when a join finds no match
 - Table aliases for shorter, clearer queries
-
+- Self-join: joining a table to itself with two aliases
 This list grows only when a new idea comes up, not with every problem.
 
 ---
