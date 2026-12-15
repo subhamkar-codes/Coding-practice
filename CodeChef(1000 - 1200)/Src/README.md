@@ -30,6 +30,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 14 | Zero String | ZeroString.java | 1042 | Comparing two strategies and taking the smaller count: delete every 1, or flip once and delete the original 0s |
 | 15 | Airline Restrictions | AirlineRestrictions.java | 1042 | Try each bag as the carried one: the other two checked in must sum to at most `D`, and the carried bag must weigh at most `E` |
 | 16 | Odd Pairs | OddPairs.java | 1044 | Parity counting: a sum is odd only when one number is odd and the other even, so the answer is `2 * odd * even` for ordered pairs. A `long` avoids overflow at N = 10⁹. |
+| 17 | Chef and his Students | ChefAndHisStudents.java | 1047 | Pattern counting: after everyone turns around, a pair talking to each other was `<>` in the original string, so count adjacent `<>` pairs |
+
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
