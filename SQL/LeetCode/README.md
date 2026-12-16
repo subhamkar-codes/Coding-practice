@@ -17,7 +17,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 175 | Combine Two Tables | `P0175_CombineTwoTables.sql` | Easy | `LEFT JOIN` from `Person` to `Address` on `personId`, so every person is kept. When there is no matching address, `city` and `state` come back as `NULL`. |
 | 181 | Employees Earning More Than Their Managers | `P0181_EmployeesEarningMoreThanTheirManagers.sql` | Easy | Self-join `Employee` as `e` (employee) and `m` (manager) on `e.managerId = m.id`, then keep rows where `e.salary > m.salary`. Employees with no manager drop out of the inner join. |
 | 182 | Duplicate Emails | `P0182_DuplicateEmails.sql` | Easy | Group rows by `email` and keep only groups with more than one row using `HAVING COUNT(email) > 1`. |
-
+| 183 | Customers Who Never Order | `P0183_CustomersWhoNeverOrder.sql` | Easy | `LEFT JOIN` `Customers` to `Orders` on `id = customerId`, then keep rows where `Orders.customerId IS NULL`, meaning the customer had no match. |
 New rows are added only for problems marked solved on LeetCode.
 
 ---

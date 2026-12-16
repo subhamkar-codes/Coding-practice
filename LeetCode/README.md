@@ -47,7 +47,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 190 | Reverse Bits | `solutions/src/P0190_ReverseBits.java` | Easy | Extract the 32 bits of `n` into an array with `n & 1` and `n >>> 1`, then rebuild the number with the bits in reverse order. O(1) time and O(1) space, since the array is always 32 long. |
 | 191 | Number of 1 Bits | `solutions/src/P0191_NumberOf1Bits.java` | Easy | Test the lowest bit with `n & 1`, shift right with `>>>`, and count the 1s until `n` becomes 0. O(1) time (at most 32 iterations), O(1) space. |
 | 202 | Happy Number | `solutions/src/P0202_HappyNumber.java` | Easy | Repeatedly replace `n` with the sum of the squares of its digits, storing every value in a `HashSet`. Reaching 1 means happy; seeing a value twice means a cycle that never reaches 1. |
-
+| 203 | Remove Linked List Elements | `solutions/src/P0203_RemoveLinkedListElements.java` | Easy | Walk the list with `prev` and `curr`. Unlink a matching node by pointing `prev.next` past it, handling a matching head separately by moving `head` forward. O(n) time, O(1) space. |
 
 ## File Structure
 
