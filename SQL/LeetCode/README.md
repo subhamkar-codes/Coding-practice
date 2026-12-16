@@ -19,6 +19,8 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 182 | Duplicate Emails | `P0182_DuplicateEmails.sql` | Easy | Group rows by `email` and keep only groups with more than one row using `HAVING COUNT(email) > 1`. |
 | 183 | Customers Who Never Order | `P0183_CustomersWhoNeverOrder.sql` | Easy | `LEFT JOIN` `Customers` to `Orders` on `id = customerId`, then keep rows where `Orders.customerId IS NULL`, meaning the customer had no match. |
 New rows are added only for problems marked solved on LeetCode.
+| 196 | Delete Duplicate Emails | `P0196_DeleteDuplicateEmails.sql` | Easy | Self-join `Person` as `p` and `q` on `email`, and `DELETE p` where `p.id > q.id`, so only the smallest `id` per email remains. |
+
 
 ---
 
@@ -47,7 +49,7 @@ LEFT JOIN Address a
 - Table aliases for shorter, clearer queries
 - Self-join: joining a table to itself with two aliases
 - `GROUP BY` with `HAVING` to filter groups, and why `WHERE` can't filter aggregates
-
+- `DELETE` with a self-join, and testing a delete with a `SELECT` first
 This list grows only when a new idea comes up, not with every problem.
 ---
 
