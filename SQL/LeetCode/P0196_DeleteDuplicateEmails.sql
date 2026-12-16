@@ -38,14 +38,15 @@ SELECT * FROM Person;
     FROM person p
 	JOIN person q
     ON p.email = q.email
-    WHERE (p.id > q.id);
-	
-   
-
-
+    WHERE (p.id > q.id);	
 
 -- YOUR QUERY ENDS HERE:
 
 
 -- STEP 6: Verify remaining records
 SELECT * FROM Person;
+
+
+
+
+DROP TABLE Person;
