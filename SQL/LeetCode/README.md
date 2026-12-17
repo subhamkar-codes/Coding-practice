@@ -20,6 +20,8 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 183 | Customers Who Never Order | `P0183_CustomersWhoNeverOrder.sql` | Easy | `LEFT JOIN` `Customers` to `Orders` on `id = customerId`, then keep rows where `Orders.customerId IS NULL`, meaning the customer had no match. |
 New rows are added only for problems marked solved on LeetCode.
 | 196 | Delete Duplicate Emails | `P0196_DeleteDuplicateEmails.sql` | Easy | Self-join `Person` as `p` and `q` on `email`, and `DELETE p` where `p.id > q.id`, so only the smallest `id` per email remains. |
+| 197 | Rising Temperature | `P0197_RisingTemperature.sql` | Easy | Self-join `Weather` as `today` and `yesterday` on `yesterday.recordDate = DATE_SUB(today.recordDate, INTERVAL 1 DAY)`, then keep rows where `today.temperature > yesterday.temperature`. |
+
 
 
 ---
@@ -51,6 +53,9 @@ LEFT JOIN Address a
 - `GROUP BY` with `HAVING` to filter groups, and why `WHERE` can't filter aggregates
 - `DELETE` with a self-join, and testing a delete with a `SELECT` first
 This list grows only when a new idea comes up, not with every problem.
+- Date arithmetic in a join with `DATE_SUB`, so rows are matched by calendar day and not by row order
+
+
 ---
 
 ## How I work on each problem
