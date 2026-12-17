@@ -32,6 +32,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 16 | Odd Pairs | OddPairs.java | 1044 | Parity counting: a sum is odd only when one number is odd and the other even, so the answer is `2 * odd * even` for ordered pairs. A `long` avoids overflow at N = 10⁹. |
 | 17 | Chef and his Students | ChefAndHisStudents.java | 1047 | Pattern counting: after everyone turns around, a pair talking to each other was `<>` in the original string, so count adjacent `<>` pairs |
 | 18 | End Sorted | EndSorted.java | 1049 | Index arithmetic: moving `1` to the front costs its index, moving `N` to the end costs its distance from the last position, and if `1` starts to the right of `N` one swap does both jobs, so subtract 1 |
+| 19 | Prime Reversal | PrimeReversal.java | 1053 | Observation: reversing a length-2 substring swaps adjacent characters, so `A` can be rearranged freely and the answer is YES only when both strings have the same number of 1s |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
@@ -48,6 +49,8 @@ New rows are added in batches, only for problems marked solved on CodeChef.
 - Minimum and maximum bounds when some inputs are unknown (wildcards)
 - Conditional chains for majorities and tie-breaking
 - Comparing a few candidate strategies and keeping the minimum
+- Finding the simplest move an operation includes, then reasoning from it (here, adjacent swaps)
+
 
 This list grows only when a new idea comes up, not with every problem.
 
