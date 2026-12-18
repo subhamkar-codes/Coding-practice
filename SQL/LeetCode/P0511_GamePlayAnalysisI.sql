@@ -25,6 +25,16 @@ SELECT * FROM Activity;
 -- =================================
 
 
+SELECT player_id,min(event_date) AS first_login
+FROM activity
+GROUP BY player_id;
+
 -- =================================
 -- YOUR SOLUTION ENDS HERE
 -- =================================
+
+-- Remove the Activity table
+DROP TABLE Activity;
+
+-- Verify that it was removed
+SHOW TABLES;
