@@ -21,7 +21,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 New rows are added only for problems marked solved on LeetCode.
 | 196 | Delete Duplicate Emails | `P0196_DeleteDuplicateEmails.sql` | Easy | Self-join `Person` as `p` and `q` on `email`, and `DELETE p` where `p.id > q.id`, so only the smallest `id` per email remains. |
 | 197 | Rising Temperature | `P0197_RisingTemperature.sql` | Easy | Self-join `Weather` as `today` and `yesterday` on `yesterday.recordDate = DATE_SUB(today.recordDate, INTERVAL 1 DAY)`, then keep rows where `today.temperature > yesterday.temperature`. |
-
+| 511 | Game Play Analysis I | `P0511_GamePlayAnalysisI.sql` | Easy | `GROUP BY player_id` and take `MIN(event_date)` as `first_login`, so each player appears once with their earliest date. |
 
 
 ---
