@@ -33,6 +33,9 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 17 | Chef and his Students | ChefAndHisStudents.java | 1047 | Pattern counting: after everyone turns around, a pair talking to each other was `<>` in the original string, so count adjacent `<>` pairs |
 | 18 | End Sorted | EndSorted.java | 1049 | Index arithmetic: moving `1` to the front costs its index, moving `N` to the end costs its distance from the last position, and if `1` starts to the right of `N` one swap does both jobs, so subtract 1 |
 | 19 | Prime Reversal | PrimeReversal.java | 1053 | Observation: reversing a length-2 substring swaps adjacent characters, so `A` can be rearranged freely and the answer is YES only when both strings have the same number of 1s |
+| 20 | Hungry Ashish | HungryAshish.java | 1064 | Priority order: pizza if X ≥ Y, else burger if X ≥ Z, else nothing |
+
+
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
