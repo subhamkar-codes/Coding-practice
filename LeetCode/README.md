@@ -50,6 +50,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 203 | Remove Linked List Elements | `solutions/src/P0203_RemoveLinkedListElements.java` | Easy | Walk the list with `prev` and `curr`. Unlink a matching node by pointing `prev.next` past it, handling a matching head separately by moving `head` forward. O(n) time, O(1) space. |
 | 205 | Isomorphic Strings | `solutions/src/P0205_IsomorphicStrings.java` | Easy | Keep two HashMaps, `s` to `t` and `t` to `s`, and walk both strings together. Return false if either mapping contradicts an earlier one, or if the lengths differ. O(n) time, O(1) space for a fixed character set. |
 | 206 | Reverse Linked List | `solutions/src/P0206_ReverseLinkedList.java` | Easy | Walk the list with `prevNode` and `currNode`, saving the next node, pointing `currNode.next` back at `prevNode`, then moving both forward; `prevNode` ends as the new head. O(n) time, O(1) space. |
+| 217 | Contains Duplicate | `solutions/src/P0217_ContainsDuplicate.java` | Easy | Add each value to a `HashSet` as I loop. If `add` returns false, the value was already seen, so return true. If the loop ends, return false. O(n) time, O(n) space. |
+
 
 ## File Structure
 
