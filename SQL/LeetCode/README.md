@@ -23,7 +23,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 511 | Game Play Analysis I | `P0511_GamePlayAnalysisI.sql` | Easy | `GROUP BY player_id` and take `MIN(event_date)` as `first_login`, so each player appears once with their earliest date. |
 | 577 | Employee Bonus | P0577_EmployeeBonus.sql | Easy | `LEFT JOIN` `Employee` to `Bonus` on `empId` so every employee is kept, then keep rows where `bonus < 1000` or `bonus IS NULL` (no bonus row). |
 | 584 | Find Customer Referee | P0584_FindCustomerReferee.sql | Easy | Select `name` from `Customer` where `referee_id != 2` or `referee_id IS NULL`, because `NULL != 2` is not true. |
-
+| 586 | Customer Placing the Largest Number of Orders | P0586_CustomerPlacingTheLargestNumberOfOrders.sql | Easy | Use a CTE to calculate each customer's order count, then a scalar subquery with MAX() to find the customer with the highest count. |
 
 New rows are added only for problems marked solved on LeetCode.
 ---
