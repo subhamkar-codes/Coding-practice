@@ -36,6 +36,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 20 | Hungry Ashish | HungryAshish.java | 1064 | Priority order: pizza if X ≥ Y, else burger if X ≥ Z, else nothing |
 | 21 | Mask Policy | MaskPolicy.java | 1064 | Using Math.min so calculate Lowest possiable output |
 | 22 | Counting Problem | CountingProblem.java | 1065 | Use parity: a valid partition exists if the array contains an even number of odd elements, at least two. |
+| 23 | Tanu and Head-bob | TanuAndHeadBob.java | 1065 | Classify using character presence: `I` means INDIAN, otherwise `Y` means NOT INDIAN, and neither means NOT SURE. |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
