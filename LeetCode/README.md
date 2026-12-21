@@ -52,7 +52,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 206 | Reverse Linked List | `solutions/src/P0206_ReverseLinkedList.java` | Easy | Walk the list with `prevNode` and `currNode`, saving the next node, pointing `currNode.next` back at `prevNode`, then moving both forward; `prevNode` ends as the new head. O(n) time, O(1) space. |
 | 217 | Contains Duplicate | `solutions/src/P0217_ContainsDuplicate.java` | Easy | Add each value to a `HashSet` as I loop. If `add` returns false, the value was already seen, so return true. If the loop ends, return false. O(n) time, O(n) space. |
 | 219 | Contains Duplicate II | `solutions/src/P0219_ContainsDuplicateII.java` | Easy | Store each value's latest index in a `HashMap`. When a value repeats, if the gap between the two indices is at most `k`, return true. Otherwise replace the stored index with the current one. O(n) time, O(n) space. |
-
+| 225 | Implement Stack using Queues | `solutions/src/P0225_ImplementStackUsingQueues.java` | Easy | Keep one queue. On push, add the value to the back, then move the **n - 1** older elements from front to back so the newest is at the **front**. Pop and top read the **front**. O(**n**) push, O(**1**) pop/top/empty. |
 
 ## File Structure
 
