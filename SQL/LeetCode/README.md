@@ -24,6 +24,9 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 577 | Employee Bonus | P0577_EmployeeBonus.sql | Easy | `LEFT JOIN` `Employee` to `Bonus` on `empId` so every employee is kept, then keep rows where `bonus < 1000` or `bonus IS NULL` (no bonus row). |
 | 584 | Find Customer Referee | P0584_FindCustomerReferee.sql | Easy | Select `name` from `Customer` where `referee_id != 2` or `referee_id IS NULL`, because `NULL != 2` is not true. |
 | 586 | Customer Placing the Largest Number of Orders | P0586_CustomerPlacingTheLargestNumberOfOrders.sql | Easy | Use a CTE to calculate each customer's order count, then a scalar subquery with MAX() to find the customer with the highest count. |
+| 595 | Big Countries | P0595_BigCountries.sql | Easy | Select name, population, and area from World using WHERE with OR to filter countries having population >= 25,000,000 or area >= 3,000,000. |
+
+
 
 New rows are added only for problems marked solved on LeetCode.
 ---
