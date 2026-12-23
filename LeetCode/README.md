@@ -53,7 +53,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 217 | Contains Duplicate | `solutions/src/P0217_ContainsDuplicate.java` | Easy | Add each value to a `HashSet` as I loop. If `add` returns false, the value was already seen, so return true. If the loop ends, return false. O(n) time, O(n) space. |
 | 219 | Contains Duplicate II | `solutions/src/P0219_ContainsDuplicateII.java` | Easy | Store each value's latest index in a `HashMap`. When a value repeats, if the gap between the two indices is at most `k`, return true. Otherwise replace the stored index with the current one. O(n) time, O(n) space. |
 | 225 | Implement Stack using Queues | `solutions/src/P0225_ImplementStackUsingQueues.java` | Easy | Keep one queue. On push, add the value to the back, then move the **n - 1** older elements from front to back so the newest is at the **front**. Pop and top read the **front**. O(**n**) push, O(**1**) pop/top/empty. |
-\| 226 | Invert Binary Tree | `solutions/src/P0226_InvertBinaryTree.java` | Easy | Use recursive preorder traversal to swap the left and right child references at every node. No extra collection required. O(**n**) time, O(**h**) auxiliary space due to the recursion stack. |
+| 226 | Invert Binary Tree | `solutions/src/P0226_InvertBinaryTree.java` | Easy | Use recursive preorder traversal to swap the left and right child references at every node. No extra collection required. O(**n**) time, O(**h**) auxiliary space due to the recursion stack. |
+| 228 | Summary Ranges | `solutions/src/P0228_SummaryRanges.java` | Easy | Use three pointers to track the start, end, and next element of consecutive ranges. Handle single-element ranges separately. O(**n**) time, O(**1**) auxiliary space. |
 
 
 ## File Structure
