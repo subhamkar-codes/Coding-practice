@@ -26,7 +26,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 586 | Customer Placing the Largest Number of Orders | P0586_CustomerPlacingTheLargestNumberOfOrders.sql | Easy | Use a CTE to calculate each customer's order count, then a scalar subquery with MAX() to find the customer with the highest count. |
 | 595 | Big Countries | P0595_BigCountries.sql | Easy | Select name, population, and area from World using WHERE with OR to filter countries having population >= 25,000,000 or area >= 3,000,000. |
 | 596 | Classes With at Least 5 Students | P0596_ClassesWithAtLeast5Students.sql | Easy | Group rows by class and use COUNT() with HAVING to find classes containing at least 5 students. |
-
+| 607 | Sales Person | P0607_SalesPerson.sql | Easy | Use a subquery with JOIN and NOT IN to exclude salespeople who have made at least one sale to the company named RED. |
 
 New rows are added only for problems marked solved on LeetCode.
 ---
