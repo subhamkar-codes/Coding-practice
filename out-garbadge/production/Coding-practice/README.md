@@ -39,7 +39,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 23 | Tanu and Head-bob | TanuAndHeadBob.java | 1065 | Classify using character presence: `I` means INDIAN, otherwise `Y` means NOT INDIAN, and neither means NOT SURE. |
 | 24 | Pseudo Sorted Array | PseudoSortedArray.java | 1067 | Count descending adjacent pairs; if exactly one exists, verify that swapping it satisfies both neighboring boundary conditions. |
 | 25 | Prime Generator | PrimeGenerator.java | 1620 | Use a base Sieve of Eratosthenes and a Segmented Sieve to generate primes within a given range efficiently. |
-
+| 26 | Equalize AB  | EqualizeAB.java | 1069   | Determine whether the absolute difference between A and B is divisible by 2X, since each operation changes their difference by 2X. |
 New rows are added in batches, only for problems marked solved on CodeChef.
 
 ---
