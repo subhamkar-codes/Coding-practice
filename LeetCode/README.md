@@ -55,7 +55,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 225 | Implement Stack using Queues | `solutions/src/P0225_ImplementStackUsingQueues.java` | Easy | Keep one queue. On push, add the value to the back, then move the **n - 1** older elements from front to back so the newest is at the **front**. Pop and top read the **front**. O(**n**) push, O(**1**) pop/top/empty. |
 | 226 | Invert Binary Tree | `solutions/src/P0226_InvertBinaryTree.java` | Easy | Use recursive preorder traversal to swap the left and right child references at every node. No extra collection required. O(**n**) time, O(**h**) auxiliary space due to the recursion stack. |
 | 228 | Summary Ranges | `solutions/src/P0228_SummaryRanges.java` | Easy | Use three pointers to track the start, end, and next element of consecutive ranges. Handle single-element ranges separately. O(**n**) time, O(**1**) auxiliary space. |
-
+| 231 | Power of Two | `solutions/src/P0231_PowerOfTwo.java` | Easy | Check whether a positive integer contains exactly one set bit using `n & (n - 1)`. Reject non-positive values to handle zero and negative integers. O(**1**) time and O(**1**) space. |
 
 ## File Structure
 
