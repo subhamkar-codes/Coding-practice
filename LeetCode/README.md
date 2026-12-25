@@ -56,6 +56,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 226 | Invert Binary Tree | `solutions/src/P0226_InvertBinaryTree.java` | Easy | Use recursive preorder traversal to swap the left and right child references at every node. No extra collection required. O(**n**) time, O(**h**) auxiliary space due to the recursion stack. |
 | 228 | Summary Ranges | `solutions/src/P0228_SummaryRanges.java` | Easy | Use three pointers to track the start, end, and next element of consecutive ranges. Handle single-element ranges separately. O(**n**) time, O(**1**) auxiliary space. |
 | 231 | Power of Two | `solutions/src/P0231_PowerOfTwo.java` | Easy | Check whether a positive integer contains exactly one set bit using `n & (n - 1)`. Reject non-positive values to handle zero and negative integers. O(**1**) time and O(**1**) space. |
+| 232 | Implement Queue using Stacks | `solutions/src/P0232_ImplementQueueUsingStacks.java` | Easy | Implement a FIFO queue using two stacks. Transfer elements from the input stack to the output stack only when the output stack is empty, preserving queue order. O(**1**) amortized time per operation and O(**n**) space. |
+
 
 ## File Structure
 
