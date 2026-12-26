@@ -41,6 +41,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 25 | Prime Generator | PrimeGenerator.java | 1620 | Use a base Sieve of Eratosthenes and a Segmented Sieve to generate primes within a given range efficiently. |
 | 26 | Equalize AB  | EqualizeAB.java | 1069   | Determine whether the absolute difference between A and B is divisible by 2X, since each operation changes their difference by 2X. |
 | 27 | Three Friends | ThreeFriends.java | 1000 | Determine whether one given magnitude equals the sum of the other two, allowing signed differences to sum to zero. |
+| 28 | The Attack of Queen | TheAttackOfQueen.java | 1000 | Count all attacked cells using horizontal, vertical, and four diagonal directions with boundary-based minimum calculations. |
+
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
