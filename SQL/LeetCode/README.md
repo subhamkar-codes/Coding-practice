@@ -29,6 +29,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 607 | Sales Person | P0607_SalesPerson.sql | Easy | Use a subquery with JOIN and NOT IN to exclude salespeople who have made at least one sale to the company named RED. |
 | 610 | Triangle Judgement | P0610_TriangleJudgement.sql | Easy | Apply the Triangle Inequality Theorem using GREATEST(), arithmetic operations, and CASE WHEN to determine whether three sides form a valid triangle. |
 | 619 | Biggest Single Number | P0619_BiggestSingleNumber.sql | Easy | Use GROUP BY and HAVING COUNT() to identify single-occurrence numbers, then a derived table and MAX() to find the greatest. |
+| 620 | Not Boring Movies | P0620_NotBoringMovies.sql | Easy | Filter movies using modulo (%) to identify odd IDs, exclude specific descriptions using WHERE, and sort results by rating with ORDER BY DESC. |
 
 New rows are added only for problems marked solved on LeetCode.
 ---
