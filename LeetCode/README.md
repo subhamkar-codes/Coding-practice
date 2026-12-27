@@ -58,7 +58,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 231 | Power of Two | `solutions/src/P0231_PowerOfTwo.java` | Easy | Check whether a positive integer contains exactly one set bit using `n & (n - 1)`. Reject non-positive values to handle zero and negative integers. O(**1**) time and O(**1**) space. |
 | 232 | Implement Queue using Stacks | `solutions/src/P0232_ImplementQueueUsingStacks.java` | Easy | Implement a FIFO queue using two stacks. Transfer elements from the input stack to the output stack only when the output stack is empty, preserving queue order. O(**1**) amortized time per operation and O(**n**) space. |
 | 234 | Palindrome Linked List | `solutions/src/P0234_PalindromeLinkedList.java` | Easy | Guided solve, independent reattempt pending |
-
+| 242 | Valid Anagram | `solutions/src/P0242_ValidAnagram.java` | Easy | Array, String, Hash Table, Sorting |
 ## File Structure
 
 Each file is named `P<number>_<ProblemName>.java`. The `P` prefix lets the class name start with a letter, as Java requires.
