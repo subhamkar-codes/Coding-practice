@@ -40,9 +40,9 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 24 | Pseudo Sorted Array | PseudoSortedArray.java | 1067 | Count descending adjacent pairs; if exactly one exists, verify that swapping it satisfies both neighboring boundary conditions. |
 | 25 | Prime Generator | PrimeGenerator.java | 1620 | Use a base Sieve of Eratosthenes and a Segmented Sieve to generate primes within a given range efficiently. |
 | 26 | Equalize AB  | EqualizeAB.java | 1069   | Determine whether the absolute difference between A and B is divisible by 2X, since each operation changes their difference by 2X. |
-| 27 | Three Friends | ThreeFriends.java | 1000 | Determine whether one given magnitude equals the sum of the other two, allowing signed differences to sum to zero. |
-| 28 | The Attack of Queen | TheAttackOfQueen.java | 1000 | Count all attacked cells using horizontal, vertical, and four diagonal directions with boundary-based minimum calculations. |
-
+| 27 | Three Friends | ThreeFriends.java | 1070 | Determine whether one given magnitude equals the sum of the other two, allowing signed differences to sum to zero. |
+| 28 | The Attack of Queen | TheAttackOfQueen.java | 1071 | Count all attacked cells using horizontal, vertical, and four diagonal directions with boundary-based minimum calculations. |
+| 29 | Covid and Theatre Tickets | CovidAndTheatreTickets.java | 1077 | Calculate maximum tickets by selecting alternate rows and alternate seats within each selected row. |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
