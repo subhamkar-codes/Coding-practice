@@ -30,6 +30,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 610 | Triangle Judgement | P0610_TriangleJudgement.sql | Easy | Apply the Triangle Inequality Theorem using GREATEST(), arithmetic operations, and CASE WHEN to determine whether three sides form a valid triangle. |
 | 619 | Biggest Single Number | P0619_BiggestSingleNumber.sql | Easy | Use GROUP BY and HAVING COUNT() to identify single-occurrence numbers, then a derived table and MAX() to find the greatest. |
 | 620 | Not Boring Movies | P0620_NotBoringMovies.sql | Easy | Filter movies using modulo (%) to identify odd IDs, exclude specific descriptions using WHERE, and sort results by rating with ORDER BY DESC. |
+| 627 | Swap Sex of Employees | P0627_SwapSexOfEmployees.sql | Easy | Update existing table values using UPDATE and SET, with CASE WHEN to conditionally swap employee gender values. |
 
 New rows are added only for problems marked solved on LeetCode.
 ---
