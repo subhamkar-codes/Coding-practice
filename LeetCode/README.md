@@ -59,6 +59,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 232 | Implement Queue using Stacks | `solutions/src/P0232_ImplementQueueUsingStacks.java` | Easy | Implement a FIFO queue using two stacks. Transfer elements from the input stack to the output stack only when the output stack is empty, preserving queue order. O(**1**) amortized time per operation and O(**n**) space. |
 | 234 | Palindrome Linked List | `solutions/src/P0234_PalindromeLinkedList.java` | Easy | Guided solve, independent reattempt pending |
 | 242 | Valid Anagram | `solutions/src/P0242_ValidAnagram.java` | Easy | Array, String, Hash Table, Sorting |
+| 257 | Binary Tree Paths | `solutions/src/P0257_BinaryTreePaths.java` | Easy | Tree, DFS, Backtracking, String |
+
 ## File Structure
 
 Each file is named `P<number>_<ProblemName>.java`. The `P` prefix lets the class name start with a letter, as Java requires.
@@ -90,6 +92,8 @@ Files can include a `main` method with `Scanner` input for local testing and a p
 - Converting letters to numbers with `char` arithmetic and base-26 accumulation
 - Bit manipulation: extracting bits with `& 1` and unsigned shifts with `>>>`
 - Reversing links in place with three pointers (previous, current, next)
+- Backtracking with a shared `StringBuilder`: save the previous path length, explore recursively, then restore the path with `setLength`
+- Building root-to-leaf tree paths using preorder DFS and storing completed paths at leaf nodes
 
 ## Tech
 
