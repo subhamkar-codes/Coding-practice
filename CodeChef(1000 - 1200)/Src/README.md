@@ -6,7 +6,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 
 **Status:** In progress
 
-**Solved:** 27 problems
+**Solved:** 30 problems
 
 ---
 
@@ -43,6 +43,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 27 | Three Friends | ThreeFriends.java | 1070 | Determine whether one given magnitude equals the sum of the other two, allowing signed differences to sum to zero. |
 | 28 | The Attack of Queen | TheAttackOfQueen.java | 1071 | Count all attacked cells using horizontal, vertical, and four diagonal directions with boundary-based minimum calculations. |
 | 29 | Covid and Theatre Tickets | CovidAndTheatreTickets.java | 1077 | Calculate maximum tickets by selecting alternate rows and alternate seats within each selected row. |
+| 30 | Digit Sum Parities | DigitSumParities.java | 1077 | Calculate digit sums of consecutive candidates and select the smallest number whose digit-sum parity differs from the original. |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
