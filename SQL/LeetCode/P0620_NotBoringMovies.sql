@@ -32,4 +32,4 @@ ORDER BY rating DESC;
 
 
 -- 5. CLEANUP
--- DROP TABLE IF EXISTS Cinema;
+DROP TABLE IF EXISTS Cinema;
