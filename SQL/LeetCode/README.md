@@ -33,7 +33,7 @@ I started SQL practice here because my projects use MySQL, and I want to write q
 | 627 | Swap Sex of Employees | P0627_SwapSexOfEmployees.sql | Easy | Update existing table values using UPDATE and SET, with CASE WHEN to conditionally swap employee gender values. |
 | 1050 | Actors and Directors Who Cooperated At Least Three Times | P1050_ActorsAndDirectorsWhoCooperatedAtLeastThreeTimes.sql | Easy | Group records by actor-director pairs using GROUP BY, then filter groups with at least three collaborations using HAVING and COUNT(). |
 New rows are added only for problems marked solved on LeetCode.
-
+| 1068 | Product Sales Analysis I | P1068_ProductSalesAnalysisI.sql | Easy | Combine sales and product information using INNER JOIN on the common product_id column to retrieve product name, year, and price. |
 
 ---
 
