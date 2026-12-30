@@ -14,12 +14,12 @@ Languages: **Java**, **C** and **SQL** (MySQL).
 
 ```text
 Coding-practice/
-├── LeetCode/                  Java solutions
+├── LeetCode/Java solutions
 ├── SQL/
-│   └── LeetCode/              MySQL solutions
-├── CodeChef(500 -1000)/       Java
+│   └── LeetCode/MySQL solutions
+├── CodeChef(500 -1000)/Java
 ├── CodeChef(1000 - 1200)/
-│   └── Src/                   Java
+│   └── Src/Java
 ├── CodeChef/
 ├── CC Beginner DSA/
 │   └── String/
