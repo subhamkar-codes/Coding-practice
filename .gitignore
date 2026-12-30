@@ -15,5 +15,8 @@
 /dataSources/
 /dataSources.local.xml
 
-# Generated build output
+# Generated and IDE files
 /out-garbadge/
+/.idea/
+.name
+/misc.xml
