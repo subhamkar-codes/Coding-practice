@@ -61,7 +61,9 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 242 | Valid Anagram | `solutions/src/P0242_ValidAnagram.java` | Easy | Array, String, Hash Table, Sorting |
 | 257 | Binary Tree Paths | `solutions/src/P0257_BinaryTreePaths.java` | Easy | Tree, DFS, Backtracking, String |
 | 258 | Add Digits | `solutions/src/P0258_AddDigits.java` | Easy | Math, Number Theory, Digital Root |
+| 263 | Ugly Number | `solutions/src/P0263_UglyNumber.java` | Easy | Math, Number Theory |
 ## File Structure
+
 
 Each file is named `P<number>_<ProblemName>.java`. The `P` prefix lets the class name start with a letter, as Java requires.
 
