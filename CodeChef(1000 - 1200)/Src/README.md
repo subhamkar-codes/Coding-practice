@@ -45,7 +45,13 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 29 | Covid and Theatre Tickets | CovidAndTheatreTickets.java | 1077 | Calculate maximum tickets by selecting alternate rows and alternate seats within each selected row. |
 | 30 | Digit Sum Parities | DigitSumParities.java | 1077 | Calculate digit sums of consecutive candidates and select the smallest number whose digit-sum parity differs from the original. |
 | 31 | Magician versus Chef | MagicianVersusChef.java | 1088 | Track the coin's current position and update it whenever a swap involves its box. |
+| 32 | Far Away | FarAway.java | 1090 | Maximize each element's contribution by choosing the farther endpoint (1 or M), then accumulate the distances. |
+
+
+
 New rows are added in batches, only for problems marked solved on CodeChef.
+
+
 
 ---
 
