@@ -48,5 +48,5 @@ ON Sales.product_id = Product.product_id;
 
 -- 5. CLEANUP
 
--- DROP TABLE IF EXISTS Sales;
--- DROP TABLE IF EXISTS Product;
+ DROP TABLE IF EXISTS Sales;
+ DROP TABLE IF EXISTS Product;
