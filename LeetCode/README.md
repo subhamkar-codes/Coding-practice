@@ -62,6 +62,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 257 | Binary Tree Paths | `solutions/src/P0257_BinaryTreePaths.java` | Easy | Tree, DFS, Backtracking, String |
 | 258 | Add Digits | `solutions/src/P0258_AddDigits.java` | Easy | Math, Number Theory, Digital Root |
 | 263 | Ugly Number | `solutions/src/P0263_UglyNumber.java` | Easy | Math, Number Theory |
+| 268 | Missing Number | `solutions/src/P0268_MissingNumber.java` | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting |
+
 ## File Structure
 
 
