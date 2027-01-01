@@ -63,6 +63,8 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 258 | Add Digits | `solutions/src/P0258_AddDigits.java` | Easy | Math, Number Theory, Digital Root |
 | 263 | Ugly Number | `solutions/src/P0263_UglyNumber.java` | Easy | Math, Number Theory |
 | 268 | Missing Number | `solutions/src/P0268_MissingNumber.java` | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting |
+| 278 | First Bad Version | `solutions/src/P0278_FirstBadVersion.java` | Easy | Binary Search, Interactive |
+
 
 ## File Structure
 
@@ -98,6 +100,8 @@ Files can include a `main` method with `Scanner` input for local testing and a p
 - Reversing links in place with three pointers (previous, current, next)
 - Backtracking with a shared `StringBuilder`: save the previous path length, explore recursively, then restore the path with `setLength`
 - Building root-to-leaf tree paths using preorder DFS and storing completed paths at leaf nodes
+- Lower-bound Binary Search on a monotonic predicate (finding the first position where a condition becomes true)
+  
 
 ## Tech
 
