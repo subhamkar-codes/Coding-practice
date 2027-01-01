@@ -47,7 +47,7 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 31 | Magician versus Chef | MagicianVersusChef.java | 1088 | Track the coin's current position and update it whenever a swap involves its box. |
 | 32 | Far Away | FarAway.java | 1090 | Maximize each element's contribution by choosing the farther endpoint (1 or M), then accumulate the distances. |
 | 33 | Group Assignment | GroupAssignment.java | 1092 | Count the frequency of each preferred group size using a frequency array or HashMap, then check whether each frequency is divisible by its corresponding group size. | 
-
+| 34 | Uncle Johny | UncleJohny.java | 1093 | Capture the original song length, sort the playlist using Bubble Sort, then use Binary Search to find its new position. |
 
 New rows are added in batches, only for problems marked solved on CodeChef.
 
