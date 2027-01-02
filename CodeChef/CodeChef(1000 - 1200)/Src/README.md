@@ -48,11 +48,8 @@ This follows my 500 to 1000 folder, which is finished. Here the problems need mo
 | 32 | Far Away | FarAway.java | 1090 | Maximize each element's contribution by choosing the farther endpoint (1 or M), then accumulate the distances. |
 | 33 | Group Assignment | GroupAssignment.java | 1092 | Count the frequency of each preferred group size using a frequency array or HashMap, then check whether each frequency is divisible by its corresponding group size. | 
 | 34 | Uncle Johny | UncleJohny.java | 1093 | Capture the original song length, sort the playlist using Bubble Sort, then use Binary Search to find its new position. |
-
+| 35 | That Is My Score! | ThatIsMyScore.java | 1094 | Track the maximum score for each of the 8 scorable problems using an array, then sum all stored maximum scores. |
 New rows are added in batches, only for problems marked solved on CodeChef.
-
-
-
 ---
 
 ## Concepts practised
