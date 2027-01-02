@@ -64,7 +64,7 @@ Solutions to LeetCode problems, solved in Java while building problem-solving sk
 | 263 | Ugly Number | `solutions/src/P0263_UglyNumber.java` | Easy | Math, Number Theory |
 | 268 | Missing Number | `solutions/src/P0268_MissingNumber.java` | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting |
 | 278 | First Bad Version | `solutions/src/P0278_FirstBadVersion.java` | Easy | Binary Search, Interactive |
-
+| 1796 | Second Largest Digit in a String | `solutions/src/P1796_SecondLargestDigitInAString.java` | Easy | String |
 
 ## File Structure
 
@@ -101,7 +101,7 @@ Files can include a `main` method with `Scanner` input for local testing and a p
 - Backtracking with a shared `StringBuilder`: save the previous path length, explore recursively, then restore the path with `setLength`
 - Building root-to-leaf tree paths using preorder DFS and storing completed paths at leaf nodes
 - Lower-bound Binary Search on a monotonic predicate (finding the first position where a condition becomes true)
-  
+- Single-pass tracking of the two largest distinct values using O(1) auxiliary space
 
 ## Tech
 
