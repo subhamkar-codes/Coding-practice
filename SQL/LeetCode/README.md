@@ -36,6 +36,7 @@ New rows are added only for problems marked solved on LeetCode.
 | 1068 | Product Sales Analysis I | P1068_ProductSalesAnalysisI.sql | Easy | Combine sales and product information using INNER JOIN on the common product_id column to retrieve product name, year, and price. |
 | 1075 | Project Employees I | P1075_ProjectEmployeesI.sql | Easy | Join Project and Employee tables, group employees by project_id, calculate average experience using SUM() and COUNT(), and round the result using ROUND(). |
 | 1084 | Sales Analysis III | P1084_SalesAnalysisIII.sql | Easy | Use a subquery with GROUP BY and HAVING to identify products whose earliest and latest sales dates both fall within Q1 2019 using MIN() and MAX(). |
+| 1141 | User Activity for the Past 30 Days I | P1141_UserActivityForThePast30DaysI.sql | Easy | Filter activity records within a 30-day date range using WHERE, group by activity_date, and count unique daily users using COUNT(DISTINCT user_id). |
 ---
 
 ## Example
